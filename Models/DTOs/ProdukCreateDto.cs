@@ -7,7 +7,7 @@ namespace dotnet_crud_api.Models.DTOs
         [Required(ErrorMessage = "Nama produk harus diisi.")]
         public string Nama { get; set; } = string.Empty;
 
-        [Range(0.01, 1000000, ErrorMessage = "Harga harus antara 0.01 dan 1.000.000.")]
+        [Range(1000, 1000000, ErrorMessage = "Harga minimal 1000.")]
         public decimal Harga { get; set; }
 
         [Required(ErrorMessage = "ID Kategori wajib diisi.")]
